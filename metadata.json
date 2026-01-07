@@ -1,0 +1,7 @@
+{
+  "name": "ArchifyB.Ai",
+  "description": "Transform rough hand-drawn sketches into professional architectural blueprints using advanced AI. Upload your sketch and get a detailed plan instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
